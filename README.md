@@ -4,7 +4,7 @@ A Monte Carlo model for the 2026 FIFA World Cup, and the site that presents its
 output: advancement probabilities for all 48 teams and a single coherent
 recommended bracket.
 
-**Live:** https://wc26-bracket.vercel.app
+**Live:** https://wc26-mayankgoel214s-projects.vercel.app
 
 **Stack:** Python (standard library only) · Next.js 15 · TypeScript · Vercel
 
